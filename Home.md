@@ -12,7 +12,7 @@ Stable, simple and fast, easy-to-use multi-agent protocol management system
 
 ## v1.7.4
 🟡️更新后流量记录将从原有的实时，变更成次日生成昨日流量记录。如记录没有正常生成将会在更新日的下一个0时生成。  
-🟢修复排序问题
+🟢修复排序问题  
 🟢修复有手续费切换至无手续费支付方式时手续费依然存在的问题  
 🟢默认Clash配置enhanced mode强制为fake-ip  
 💡新增Hysteria协议  
