@@ -1,4 +1,4 @@
 - [首页](Home)
-- [安装指南](Installation-Guide)
+- [更新日志](更新日志)
 - [使用说明](Usage)
 - [常见问题](FAQ)
